@@ -44,6 +44,21 @@ Now, we can install pandas library.
 ![image](https://github.com/mrsheeda/Docker/assets/59265997/c93ba5ea-eece-46eb-b6f9-1c703cf5574d)
 
 **Whenever we leave the container, all the changes like installation of library (panda) will disappear and we need to re-install it again**
+## That's where we use DOCKERFILE
 
 ***
 
+* **DOCKERFILE Sample**
+
+ FROM python:3.9
+ RUN pip instlal pandas
+ ENTRYPOINT [ "bash" ]
+
+In this Dockerfile:
+
+* **FROM python:3.9 **sets the base image to Python 3.9.
+* **RUN pip install pandas** installs the pandas library using pip within the container.
+*** ENTRYPOINT [ "bash" ] **specifies that the container should start with the bash shell as the entry point.
+
+
+***
