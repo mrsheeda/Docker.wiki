@@ -19,4 +19,31 @@ _winpty docker run -it ubuntu bash_
 
 ![image](https://github.com/mrsheeda/Docker/assets/59265997/43829ad8-8bd5-4737-bbe0-f5ad66e2987c)
 
+Use EXIT command to exit from container.
+
 ***
+
+* **ANOTHER EXAMPLE**
+
+_docker run -it python:3.9_
+
+Executing this command will start an interactive session inside the Python 3.9 container, allowing you to run Python commands and scripts
+
+![image](https://github.com/mrsheeda/Docker/assets/59265997/5f1fe111-b4c6-44cd-a362-d88fa07a2d9f)
+
+If we will try to install any library, it won't work as we have Python interactive session rather the Linux interactive bash session 
+
+![image](https://github.com/mrsheeda/Docker/assets/59265997/1d098f82-6903-4804-8ea2-71705a00ff11)
+
+* * Install Library on Run time (entrypoint)
+
+docker run -it --entrypoint=bash python:3.9
+
+Now, we can install pandas library.
+
+![image](https://github.com/mrsheeda/Docker/assets/59265997/c93ba5ea-eece-46eb-b6f9-1c703cf5574d)
+
+**Whenever we leave the container, all the changes like installation of library (panda) will disappear and we need to re-install it again**
+
+***
+
