@@ -66,7 +66,7 @@ Now, We will execute the command **_docker build -t test:pandas ._**
 
 Get the entrypoint in the Container, use below command
 
-docker build -it test:pandas
+_docker run -it test:pandas_
 
 ![image](https://github.com/mrsheeda/Docker/assets/59265997/c5f6da0a-1c8c-4b9a-b98c-4a0f8f4701bd)
 
