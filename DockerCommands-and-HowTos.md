@@ -4,6 +4,9 @@ _docker run hello-world_
 
 Note: Make sure Docker Enginer (Docker Desktop) or Docker Daemon is running before executing above command.
 
+![image](https://github.com/mrsheeda/Docker/assets/59265997/4fab52c2-8a3d-4ae0-862e-aa5a1aa0ce6b)
+
+
 ***
 
 * **Getting Shell of a Container**
