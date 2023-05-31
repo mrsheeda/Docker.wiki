@@ -56,9 +56,21 @@ Now, we can install pandas library.
 
 In this Dockerfile:
 
-* **FROM python:3.9 **sets the base image to Python 3.9.
+* **FROM python:3.9** sets the base image to Python 3.9.
 * **RUN pip install pandas** installs the pandas library using pip within the container.
-*** ENTRYPOINT [ "bash" ] **specifies that the container should start with the bash shell as the entry point.
+* **ENTRYPOINT [ "bash" ]** specifies that the container should start with the bash shell as the entry point.
+
+Now, We will execute the command **_docker build -t test:pandas ._**
+
+![image](https://github.com/mrsheeda/Docker/assets/59265997/ee04a887-053a-4d75-bdc7-b371e8f309b1)
+
+Get the entrypoint in the Container, use below command
+
+docker build -it test:pandas
+
+![image](https://github.com/mrsheeda/Docker/assets/59265997/c5f6da0a-1c8c-4b9a-b98c-4a0f8f4701bd)
+
+
 
 
 ***
