@@ -17,10 +17,6 @@ Note: If above command do not work on windows, I am using git command line clien
 
 _winpty docker run -it ubuntu bash_
 
-
-
- 
+![image](https://github.com/mrsheeda/Docker/assets/59265997/43829ad8-8bd5-4737-bbe0-f5ad66e2987c)
 
 ***
-
-
