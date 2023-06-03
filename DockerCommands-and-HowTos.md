@@ -70,6 +70,17 @@ _docker run -it test:pandas_
 
 ![image](https://github.com/mrsheeda/Docker/assets/59265997/c5f6da0a-1c8c-4b9a-b98c-4a0f8f4701bd)
 
+**Show Docker Images**
+_docker images_
+
+![image](https://github.com/mrsheeda/Docker/assets/59265997/08cf8ccd-af8c-4257-a42f-a8ab3f9671c5)
+
+**Remove Docker Image**
+
+_docker rmi -f <ImageID>_
+
+![image](https://github.com/mrsheeda/Docker/assets/59265997/4446e856-5567-4e80-be25-d746c4f0c0ac)
+
 
 
 
